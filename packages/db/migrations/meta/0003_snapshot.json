@@ -1,5 +1,5 @@
 {
-  "id": "64accaa1-752c-4030-b550-5e4b91a45c63",
+  "id": "9ea4a9e2-771b-422b-8410-5c907ec35820",
   "prevId": "d684dc1e-0ab3-4da2-879b-3d2935792935",
   "version": "7",
   "dialect": "postgresql",
@@ -110,7 +110,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.security_events": {
       "name": "security_events",
@@ -197,7 +197,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.sessions": {
       "name": "sessions",
@@ -313,7 +313,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.users": {
       "name": "users",
@@ -485,7 +485,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.availability_days": {
       "name": "availability_days",
@@ -553,7 +553,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.certificates": {
       "name": "certificates",
@@ -728,7 +728,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.company_profiles": {
       "name": "company_profiles",
@@ -915,7 +915,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.professional_profiles": {
       "name": "professional_profiles",
@@ -1021,14 +1021,6 @@
           "primaryKey": false,
           "notNull": true,
           "default": false
-        },
-        "work_arrangement": {
-          "name": "work_arrangement",
-          "type": "work_arrangement",
-          "typeSchema": "public",
-          "primaryKey": false,
-          "notNull": true,
-          "default": "'either'"
         },
         "hourly_rate_min": {
           "name": "hourly_rate_min",
@@ -1218,7 +1210,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.trades": {
       "name": "trades",
@@ -1257,7 +1249,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.verifications": {
       "name": "verifications",
@@ -1413,7 +1405,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.work_history": {
       "name": "work_history",
@@ -1535,7 +1527,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.applications": {
       "name": "applications",
@@ -1729,7 +1721,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.conversations": {
       "name": "conversations",
@@ -1798,7 +1790,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.messages": {
       "name": "messages",
@@ -1912,7 +1904,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.projects": {
       "name": "projects",
@@ -2048,14 +2040,6 @@
           "notNull": true,
           "default": false
         },
-        "contract_type": {
-          "name": "contract_type",
-          "type": "contract_type",
-          "typeSchema": "public",
-          "primaryKey": false,
-          "notNull": true,
-          "default": "'either'"
-        },
         "rate_min": {
           "name": "rate_min",
           "type": "integer",
@@ -2067,13 +2051,6 @@
           "type": "integer",
           "primaryKey": false,
           "notNull": false
-        },
-        "housing_available": {
-          "name": "housing_available",
-          "type": "boolean",
-          "primaryKey": false,
-          "notNull": true,
-          "default": false
         },
         "travel_allowance": {
           "name": "travel_allowance",
@@ -2268,7 +2245,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.timesheet_entries": {
       "name": "timesheet_entries",
@@ -2375,7 +2352,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.timesheets": {
       "name": "timesheets",
@@ -2521,7 +2498,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.blocks": {
       "name": "blocks",
@@ -2602,7 +2579,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.favorites": {
       "name": "favorites",
@@ -2695,7 +2672,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.notification_preferences": {
       "name": "notification_preferences",
@@ -2756,7 +2733,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.notifications": {
       "name": "notifications",
@@ -2869,7 +2846,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.reports": {
       "name": "reports",
@@ -3027,7 +3004,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.reviews": {
       "name": "reviews",
@@ -3194,7 +3171,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.saved_projects": {
       "name": "saved_projects",
@@ -3275,7 +3252,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.audit_log": {
       "name": "audit_log",
@@ -3407,7 +3384,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.compliance_checks": {
       "name": "compliance_checks",
@@ -3512,7 +3489,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.jobs": {
       "name": "jobs",
@@ -3606,7 +3583,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.plans": {
       "name": "plans",
@@ -3658,7 +3635,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.settings": {
       "name": "settings",
@@ -3710,7 +3687,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     },
     "public.subscriptions": {
       "name": "subscriptions",
@@ -3818,7 +3795,7 @@
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
-      "isRLSEnabled": true
+      "isRLSEnabled": false
     }
   },
   "enums": {
@@ -3870,15 +3847,6 @@
         "ehbo",
         "asbest_herkenning",
         "other"
-      ]
-    },
-    "public.contract_type": {
-      "name": "contract_type",
-      "schema": "public",
-      "values": [
-        "zzp",
-        "employment",
-        "either"
       ]
     },
     "public.experience_band": {
@@ -3982,15 +3950,6 @@
         "verified",
         "rejected",
         "expired"
-      ]
-    },
-    "public.work_arrangement": {
-      "name": "work_arrangement",
-      "schema": "public",
-      "values": [
-        "zzp",
-        "employment",
-        "either"
       ]
     }
   },
